@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy: Price-Per-Unit &amp; Shrinkflation Comparator</title>
+  <style>body{max-width:720px;margin:40px auto;padding:0 16px;font:16px/1.6 system-ui,Arial,sans-serif;color:#1f2937}h1{font-size:26px}h2{font-size:18px;margin-top:28px}code{background:#f3f4f6;padding:1px 4px;border-radius:3px}</style>
+</head>
+<body>
+  <h1>Privacy Policy for Price-Per-Unit &amp; Shrinkflation Comparator</h1>
+  <p><strong>Effective date:</strong> December 24, 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> December 24, 2026</p>
+
+  <h2>Summary</h2>
+  <p>Price-Per-Unit &amp; Shrinkflation Comparator, by InnerShift Lab, reads product prices and pack sizes on the tab you click, normalises unit prices (per kg, litre, or piece), highlights the best value, and flags shrinkflation <strong>entirely inside your browser</strong>. It does not collect, sell, or transmit any personal data, browsing history, or shopping data to any server.</p>
+
+  <h2>What data the extension processes</h2>
+  <ul>
+    <li><strong>Current page product data:</strong> only when you click the toolbar icon, it reads visible product cards, variant selectors, notices, and JSON-LD Product data on that tab to calculate unit prices and spot shrinkflation wording. It never modifies the page.</li>
+    <li><strong>Local pack-size history:</strong> saved product snapshots (product title, domain-plus-title key, pack size, price, unit price, and timestamp) are stored strictly in <code>chrome.storage.local</code> on your device so revisiting a product can highlight shrinkage or price hikes.</li>
+    <li><strong>Manual entries:</strong> items you type into the Manual comparator or Old vs New check are processed in memory in the popup and are never uploaded anywhere.</li>
+  </ul>
+
+  <h2>What data is collected or shared</h2>
+  <p><strong>None.</strong> This extension contains no analytics, no telemetry, no advertisements, no remote scripts, and makes zero network requests. It has no background service worker and no automatic content scripts.</p>
+
+  <h2>Permissions used</h2>
+  <ul>
+    <li><code>activeTab</code> — grants temporary access to the single tab you are viewing, only after you click the extension icon.</li>
+    <li><code>scripting</code> — injects the read-only extractor script into that active tab on click to read prices, pack sizes, and structured product data.</li>
+    <li><code>storage</code> — stores your optional pack-size history locally on your device using <code>chrome.storage.local</code> so shrinkflation can be flagged across visits. You can delete individual entries or clear all history inside the popup at any time.</li>
+  </ul>
+
+  <h2>Data retention and deletion</h2>
+  <p>All saved pack-size records remain on your device inside your browser profile. You can delete any record or click "Clear all" in the Shrinkflation tab, or remove everything by uninstalling the extension.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted at this URL with a revised date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this privacy policy? Email <a href="mailto:sidharth.vijayan2111@gmail.com">sidharth.vijayan2111@gmail.com</a>.</p>
+</body>
+</html>
